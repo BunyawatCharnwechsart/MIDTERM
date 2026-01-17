@@ -1,129 +1,51 @@
-###
-GET http://localhost:3000/api/users
-###
-GET http://localhost:3000/api/users/99
+###customer
+GET http://localhost:3000/api/customer
 
 ###
-//สร้าง User ใหม่ถูกต้อง
-POST http://localhost:3000/api/users
+GET http://localhost:3000/api/customer/2
+
+###
+POST http://localhost:3000/api/customer
 Content-Type: application/json
 
 {
-    "username": "user10",
-    "password": "user1234",
-    "fristname": "user01firstname",
-    "lastname": "user01lastname"
+    "Name": "somchai",
+    "Email": "somchai@example.com",
+    "Phone": "0812345678",
+    "Address": "phayao",
+    "RegisterDate": "17/01/2569"
 }
 
 ###
-//สร้าง User ใหม่ไม่ถูกต้อง
-POST http://localhost:3000/api/users
-Content-Type: application/json
-{
-    "password": "user1234",
-    "firstname": "user01firstname",
-    "lastname": "user01lastname"
-}
-
-
------------------------------------------------------------
-###
-POST http://localhost:3000/api/users
+PATCH http://localhost:3000/api/customer/4
 Content-Type: application/json
 
 {
-    "name": "bunyawat",
-    "email": "67022669@user.com"
+    "Name": "mon"
 }
+
 ###
-POST http://localhost:3000/api/users
+DELETE  http://localhost:3000/api/customer/3
+
+###Order
+GET http://localhost:3000/api/order
+
+###
+POST  http://localhost:3000/api/order
 Content-Type: application/json
 
 {
-    "name": "bunyawat",
-    "email": "67022669@user"
-}
-###
-POST http://localhost:3000/api/users
-Content-Type: application/json
-
-{
-    "name": "bunyawat",
-    "email": "67022669@user.com",
-    "phone" : "120"
-}
-###
-POST http://localhost:3000/api/users
-Content-Type: application/json
-
-{
-    "name": "bunyawat",
-    "email": "67022669@user.com",
-    "phone" : "1234567890"
-}
-###
-GET http://localhost:3000/api/roles
-
-###
-POST http://localhost:3000/api/products
-Content-Type: application/json
-
-{
-    "productid" : "12345",
-    "name" : "apple",
-    "price" : 1220.2 ,
-    "cost" : 10.2 ,
-    "note" : ""
+    "orderDate": 21012569,
+    "totalAmount": 2500,
+    "status": "status",
+    "PaymentMethod": "PaymentMethod"
 }
 
-###การบ้าน CRUD
-GET http://localhost:3000/api/roles
+###category
+GET http://localhost:3000/api/category
 
-###
-GET http://localhost:3000/api/roles/1
+###supplier
+GET http://localhost:3000/api/supplier
 
-###
-GET http://localhost:3000/api/roles/99
-
-###
-POST http://localhost:3000/api/roles
-Content-Type: application/json
-
-{
-    "name": "TestRoles02"
-}
-
-###
-POST http://localhost:3000/api/roles
-Content-Type: application/json
-
-{
-    "name": "TestRoles0200009898989898564645"
-}
-
-###
-PATCH http://localhost:3000/api/roles/3
-Content-Type: application/json
-
-{
-    "name": "TestRoles01"
-}
-
-###
-PATCH http://localhost:3000/api/roles/10
-Content-Type: application/json
-
-{
-    "name": "TestRoles01"
-}
-
-###
-PATCH http://localhost:3000/api/roles/1
-Content-Type: application/json
-
-{
-    "name": "TestRoles0111111111111111111111111111111111111111111"
-}
-
-###
-DELETE  http://localhost:3000/api/roles/5
+###product
+GET http://localhost:3000/api/product
